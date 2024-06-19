@@ -4,7 +4,7 @@
 ➡️ Use the sidebar on the right to find more information about the module ➡️
 
 
-🎥 [COM5004 YouTube Playlist](https://www.youtube.com/playlist?list=PL9HfA4ZKbzikAtQu8kfS669DOMLwcogbP) 🎥
+🎥 [COM5004 YouTube Playlist](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinc3xljKYfNy_ePKBABS2e_) 🎥
 
 ### Python Warmup
 Warming up and recapping the basics   
