@@ -5,9 +5,11 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: ](https://www.statlearning.com/).
 
-* [Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974](https://www.amazon.co.uk/Hands-Machine-Learning-Scikit-Learn-TensorFlow/dp/1098125975/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=).
+* [Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/).
 
-* [Bruce, P., Bruce, A., Gedeck, P. (2020). 2nd Ed. Practical Statistics for Data Scientists. O’Reilly. ISBN: 978-1492072942. Available here](https://www.amazon.co.uk/Practical-Statistics-Data-Scientists-Essential/dp/149207294X).
+* [Bruce, P., Bruce, A., Gedeck, P. (2020). 2nd Ed. Practical Statistics for Data Scientists. O’Reilly. ISBN: 978-1492072942](https://learning.oreilly.com/library/view/practical-statistics-for/9781492072935/).
+
+* [Nield, T. (2022). Essential Math for Data Science: Take Control of Your Data with Fundamental Linear Algebra, Probability, and Statistics. O'Reilly. ISBN: 978-1098102937](https://learning.oreilly.com/library/view/essential-math-for/9781098102920/)
 
 ### 📚 Further Reading on Python - for our neighbouring module COM5013 Algorithms and Data Structures:
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB). **Worth reading this in advance of Level 5, especially if you're planning to COM5013 Algorithms.** 
