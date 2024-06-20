@@ -7,6 +7,8 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974](https://www.amazon.co.uk/Hands-Machine-Learning-Scikit-Learn-TensorFlow/dp/1098125975/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=).
 
+* [Bruce, P., Bruce, A., Gedeck, P. (2020). 2nd Ed. Practical Statistics for Data Scientists. O’Reilly. ISBN: 978-1492072942. Available here](https://www.amazon.co.uk/Practical-Statistics-Data-Scientists-Essential/dp/149207294X).
+
 * [McGrath, M. (2018) 2nd Ed. Python in easy steps. In Easy Steps Limited. ISBN: 978-1840788129](https://ineasysteps.com/products-page/python-easy-steps-2nd-edition/) **BNU have a copy of this book - go via KeyLinks**
 
 * [McGrath, M. (2024) 3rd Ed. Coding for beginners in easy steps: Modern Programming for All Ages. In Easy Steps Limited. ISBN: 978-1840789751](https://ineasysteps.com/products-page/coding-for-beginners-in-easy-steps-3rd-edition/) **3rd edition expected July 2024**
