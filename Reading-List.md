@@ -1,6 +1,8 @@
 In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinc3xljKYfNy_ePKBABS2e_), it is highly advised that you read/listen/watch outside of teaching sessions. Here are resources we'd recommend to support your learning of the fundamentals:
 
 ### 📚 Data Science: 
+* [VanderPlas, J. (2022). 2nd Ed. Python Data Science Handbook: Essential Tools for Working with Data. O'Reilly. ISBN: 978-1098121228](https://learning.oreilly.com/library/view/python-data-science/9781098121211/). **Really good book for data quality, visualisation and also contains machine learning sections on SKLearn**
+
 * [McGrath, M. (2018) 2nd Ed. Python in easy steps. In Easy Steps Limited. ISBN: 978-1840788129](https://ineasysteps.com/products-page/python-easy-steps-2nd-edition/) **BNU have a copy of this book - go via KeyLinks**
 
 * [McGrath, M. (2024) 3rd Ed. Coding for beginners in easy steps: Modern Programming for All Ages. In Easy Steps Limited. ISBN: 978-1840789751](https://ineasysteps.com/products-page/coding-for-beginners-in-easy-steps-3rd-edition/) **3rd edition expected July 2024**
