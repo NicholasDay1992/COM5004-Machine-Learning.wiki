@@ -1,7 +1,11 @@
 In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinc3xljKYfNy_ePKBABS2e_), it is highly advised that you read/listen/watch outside of teaching sessions. Here are resources we'd recommend to support your learning of the fundamentals:
 
-### 📚 Data Science: 
+### 📚 Data Science and Machine Learning: 
 * [VanderPlas, J. (2022). 2nd Ed. Python Data Science Handbook: Essential Tools for Working with Data. O'Reilly. ISBN: 978-1098121228](https://learning.oreilly.com/library/view/python-data-science/9781098121211/). **Really good book for data quality, visualisation and also contains machine learning sections on SKLearn**
+
+* [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: ](https://www.statlearning.com/).
+
+* Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974. [Available here](https://www.amazon.co.uk/Hands-Machine-Learning-Scikit-Learn-TensorFlow/dp/1098125975/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=).
 
 * [McGrath, M. (2018) 2nd Ed. Python in easy steps. In Easy Steps Limited. ISBN: 978-1840788129](https://ineasysteps.com/products-page/python-easy-steps-2nd-edition/) **BNU have a copy of this book - go via KeyLinks**
 
