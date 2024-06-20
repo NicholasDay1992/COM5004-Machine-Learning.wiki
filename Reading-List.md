@@ -1,6 +1,6 @@
-In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinLLOQ_9SvyxrPsUde-9Gin), it is highly advised that you read/listen/watch outside of teaching sessions. Here are resources we'd recommend to support your learning of the fundamentals:
+In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinc3xljKYfNy_ePKBABS2e_), it is highly advised that you read/listen/watch outside of teaching sessions. Here are resources we'd recommend to support your learning of the fundamentals:
 
-### 📚 Python: 
+### 📚 Data Science: 
 * [McGrath, M. (2018) 2nd Ed. Python in easy steps. In Easy Steps Limited. ISBN: 978-1840788129](https://ineasysteps.com/products-page/python-easy-steps-2nd-edition/) **BNU have a copy of this book - go via KeyLinks**
 
 * [McGrath, M. (2024) 3rd Ed. Coding for beginners in easy steps: Modern Programming for All Ages. In Easy Steps Limited. ISBN: 978-1840789751](https://ineasysteps.com/products-page/coding-for-beginners-in-easy-steps-3rd-edition/) **3rd edition expected July 2024**
