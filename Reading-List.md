@@ -9,5 +9,5 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Bruce, P., Bruce, A., Gedeck, P. (2020). 2nd Ed. Practical Statistics for Data Scientists. O’Reilly. ISBN: 978-1492072942. Available here](https://www.amazon.co.uk/Practical-Statistics-Data-Scientists-Essential/dp/149207294X).
 
-Further Reading on Python - for our neighbouring module COM5013 Algorithms and Data Structures:
+### 📚 Further Reading on Python - for our neighbouring module COM5013 Algorithms and Data Structures:
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB). **Worth reading this in advance of Level 5, especially if you're planning to COM5013 Algorithms.** 
