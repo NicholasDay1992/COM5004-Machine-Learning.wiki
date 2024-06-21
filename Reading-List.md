@@ -5,6 +5,8 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/). **This would be a good purchase if you're planning to take Deep Learning in the final year as it contains lots of content on neural networks.**
 
+* [Huyen, C. (2022). Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications. O’Reilly. ISBN: 978-1098107963](). 
+
 ### 📚 Introduction to Linear Algebra and Statistical Methods that underpin ML/DS:
 
 * [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: 978-3031387463](https://www.statlearning.com/). **A comprehensive book by Springer on all things statistics and python applications**
@@ -15,7 +17,9 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Nield, T. (2022). Essential Math for Data Science: Take Control of Your Data with Fundamental Linear Algebra, Probability, and Statistics. O'Reilly. ISBN: 978-1098102937](https://learning.oreilly.com/library/view/essential-math-for/9781098102920/)
 
+### 📚 Further Reading on Deep Learning - for L6 
 
+* 
 
 ### 📚 Further Reading on Python - for our neighbouring module COM5013 Algorithms and Data Structures:
 * [Lee, K.D. & Hubbard, S. (2024). 2nd Ed. Data Structures and Algorithms in Python. Springer. ISBN: 978-3319130712](https://link.springer.com/book/10.1007/978-3-031-42209-6?source=shoppingads&locale=en-gb&gad_source=1&gclid=Cj0KCQjw97SzBhDaARIsAFHXUWDt_ihfvDNYsJazJmEltDpFLpuzelIYEP721E63KrRTVf9mdJCy68EaAn8EEALw_wcB). **Worth reading this in advance of Level 5, especially if you're planning to COM5013 Algorithms.** 
