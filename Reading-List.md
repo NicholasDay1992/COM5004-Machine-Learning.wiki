@@ -5,7 +5,7 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/). **This would be a good purchase if you're planning to take Deep Learning in the final year as it contains lots of content on neural networks.**
 
-### 📚 Introduction to the underlying linear algebra and statistical methods that underpin this field:
+### 📚 Introduction to Linear Algebra and Statistical Methods that underpin ML/DS:
 
 * [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: 978-3031387463](https://www.statlearning.com/). **A comprehensive book by Springer on all things statistics and python applications**
 
