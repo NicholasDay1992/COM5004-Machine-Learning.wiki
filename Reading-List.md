@@ -7,6 +7,10 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Huyen, C. (2022). Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications. O’Reilly. ISBN: 978-1098107963](https://learning.oreilly.com/library/view/designing-machine-learning/9781098107956/). 
 
+* [Crowe, R., Hapke, H., Caveness, E., and Zhu D. (2024). 2nd Ed. Machine Learning Production Systems. O'Reilly. ISBN: 978-1098156015](https://learning.oreilly.com/library/view/machine-learning-production/9781098156008/) **Coming out in September 2024 - ideal next step once you've mastered the basics of ML and are looking to transition into a production environment.**
+
+* [Chen, C. (2022). Reliable Machine Learning: Applying SRE Principles to ML in Production. O’Reilly. ISBN: 978-1098106225](https://learning.oreilly.com/library/view/reliable-machine-learning/9781098106218/)
+
 ### 📚 Introduction to Linear Algebra and Statistical Methods that underpin ML/DS:
 
 * [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: 978-3031387463](https://www.statlearning.com/). **A comprehensive book by Springer on all things statistics and python applications**
