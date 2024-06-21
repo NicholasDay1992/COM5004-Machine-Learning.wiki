@@ -9,7 +9,7 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: 978-3031387463](https://www.statlearning.com/). **A comprehensive book by Springer on all things statistics and python applications**
 
-* [Cohen, M. (2022). Practical Linear Algebra for Data Science: From Core Concepts to Applications Using Python. O'Reilly. ISBN: 978-1098120610.](https://learning.oreilly.com/library/view/practical-linear-algebra/9781098120603/)
+* [Cohen, M. (2022). Practical Linear Algebra for Data Science: From Core Concepts to Applications Using Python. O'Reilly. ISBN: 978-1098120610.](https://learning.oreilly.com/library/view/practical-linear-algebra/9781098120603/) **Really good book to revise linear algebra.**
 
 * [Bruce, P., Bruce, A., Gedeck, P. (2020). 2nd Ed. Practical Statistics for Data Scientists. O’Reilly. ISBN: 978-1492072942](https://learning.oreilly.com/library/view/practical-statistics-for/9781492072935/).
 
