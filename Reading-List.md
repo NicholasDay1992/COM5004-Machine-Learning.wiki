@@ -5,7 +5,7 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/). **This would be a good purchase if you're planning to take Deep Learning in the final year as it contains lots of content on neural networks.**
 
-* [Huyen, C. (2022). Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications. O’Reilly. ISBN: 978-1098107963](). 
+* [Huyen, C. (2022). Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications. O’Reilly. ISBN: 978-1098107963](https://learning.oreilly.com/library/view/designing-machine-learning/9781098107956/). 
 
 ### 📚 Introduction to Linear Algebra and Statistical Methods that underpin ML/DS:
 
