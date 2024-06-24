@@ -19,7 +19,7 @@ Warming up and recapping the basics
 
 ### Supervised Learning
   [07 Introduction to Machine Learning + Linear Regression](...)  
-  [08 Logistic Regression](...) 
+  [08 Logistic Regression](...).      
   [09 KNN](...)  
   [10 SVM](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
 
