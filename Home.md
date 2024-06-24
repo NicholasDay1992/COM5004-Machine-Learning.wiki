@@ -24,19 +24,20 @@ Warming up and recapping the basics
   [10 SVM](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
 
 ### Unsupervised Learning
-  [11 ....](https://youtu.be/hWrMPeXrzaU)  
-  [12 ....](https://youtu.be/hWrMPeXrzaU)
+  [11 ....](...)  
+  [12 ....](...)
 
-### Trees and Graphs
-  [13 ...](https://youtu.be/Lvm1WAh5rJM)  
-  [14 ...](https://youtu.be/KbDNxRljbCY)   
-  [15 ...](https://youtu.be/Jit8gJkUGLs)   
-  [16 ...](https://youtu.be/KdhFq2-vKYM)   
-  [17 ...].   
+### Reinforcement Learning
+  [13 ...](...)  
+  [14 ...](...)    
 
 ### Introduction to Deep Learning and Neural Networks
-  [17 ANNs]...     
-  [18 Transformers and Attention]...
+  [15 ANNs: Perceptrons and loss]...     
+  [16 ANNs II - ML in Industry?]...
+
+### NLP
+  [17 Text pre-processing](...)  
+  [18 Encode & Decode Architecture - toward attention and transformers](https://youtu.be/KbDNxRljbCY)  
 
 
 
