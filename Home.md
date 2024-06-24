@@ -18,30 +18,25 @@ Warming up and recapping the basics
   [06 Seaborn](https://www.youtube.com/watch?v=qv4akl91nNc).   
 
 ### Supervised Learning
-  [07 Introduction to Machine Learning + Linear Regression](https://www.youtube.com/watch?v=WoXdzBjkLSY)  
-  [08 Logistic Regression](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
-  [09 ...](https://www.youtube.com/watch?v=WoXdzBjkLSY)  
-  [10 ...](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
+  [07 Introduction to Machine Learning + Linear Regression](...)  
+  [08 Logistic Regression](...) 
+  [09 KNN](...)  
+  [10 SVM](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
 
 ### Unsupervised Learning
   [11 ....](https://youtu.be/hWrMPeXrzaU)  
   [12 ....](https://youtu.be/hWrMPeXrzaU)
 
 ### Trees and Graphs
-  [13 Trees](https://youtu.be/Lvm1WAh5rJM)  
-  [14 BFS & DFS](https://youtu.be/KbDNxRljbCY)   
-  [15 Graphs I](https://youtu.be/Jit8gJkUGLs)   
-  [16 Graphs II - Dijkstra](https://youtu.be/KdhFq2-vKYM)   
-  [17 Graphs III - Bellman-Ford].   
+  [13 ...](https://youtu.be/Lvm1WAh5rJM)  
+  [14 ...](https://youtu.be/KbDNxRljbCY)   
+  [15 ...](https://youtu.be/Jit8gJkUGLs)   
+  [16 ...](https://youtu.be/KdhFq2-vKYM)   
+  [17 ...].   
 
-### Dynamic Programming
-  [17 Dynamic Programming I]...     
-  [18 Dynamic Programming II]...
-
-### Optional Content: DSA in C++ and Java
-If you're looking for more content on other languages, here's some material from other courses:    
-  [Java's Collections Framework](https://youtu.be/i1e11mKB1Ws?si=rzlOFH2j5uLIG2Td).   
-  [C++'s Standard Template Library](https://youtu.be/PsGytjPRR6Y)
+### Introduction to Deep Learning and Neural Networks
+  [17 ANNs]...     
+  [18 Transformers and Attention]...
 
 
 
