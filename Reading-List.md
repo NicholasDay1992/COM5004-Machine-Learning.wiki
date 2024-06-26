@@ -11,7 +11,7 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Chen, C. (2022). Reliable Machine Learning: Applying SRE Principles to ML in Production. O’Reilly. ISBN: 978-1098106225](https://learning.oreilly.com/library/view/reliable-machine-learning/9781098106218/)
 
-### 📚 Introduction to Linear Algebra and Statistical Methods that underpin ML/DS:
+### 📚 Revision on Linear Algebra and Statistical Methods that underpin ML/DS:
 
 * [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: 978-3031387463](https://www.statlearning.com/). **A comprehensive book by Springer on all things statistics and python applications**
 
@@ -21,9 +21,8 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Nield, T. (2022). Essential Math for Data Science: Take Control of Your Data with Fundamental Linear Algebra, Probability, and Statistics. O'Reilly. ISBN: 978-1098102937](https://learning.oreilly.com/library/view/essential-math-for/9781098102920/)
 
-### Furthermore, you may find it helpful to revisit A-level Statistics:
-* Edexcel, S1-S4. 
-Attwood, G., Dyer, G., Dyer, J., and Clegg, A. (2008). Statistics 1: Edexcel Modular Mathematics for AS and A-level. Pearson. 
+### Furthermore, you may find it helpful to revisit A-level Statistics for the fundamentals:
+* [Attwood, G., Dyer, G., Dyer, J., and Clegg, A. (2008). Statistics 1: Edexcel Modular Mathematics for AS and A-level. Pearson. ISBN: 978-0435519124](https://www.aectutors.co.uk/resources/resources-maths-alevel-old-specs/maths-a-level-text-ebooks) **The older version of A-Level stats textbooks which Nick took way back when! Any modern A-level Maths book on Statistics would be helpful reading!**
 
 ### 📚 Further Reading on Deep Learning - for L6 
 
