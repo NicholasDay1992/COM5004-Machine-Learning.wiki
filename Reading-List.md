@@ -21,6 +21,10 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Nield, T. (2022). Essential Math for Data Science: Take Control of Your Data with Fundamental Linear Algebra, Probability, and Statistics. O'Reilly. ISBN: 978-1098102937](https://learning.oreilly.com/library/view/essential-math-for/9781098102920/)
 
+### Furthermore, you may find it helpful to revisit A-level Statistics:
+* Edexcel, S1-S4. 
+Attwood, G., Dyer, G., Dyer, J., and Clegg, A. (2008). Statistics 1: Edexcel Modular Mathematics for AS and A-level. Pearson. 
+
 ### 📚 Further Reading on Deep Learning - for L6 
 
 * 
