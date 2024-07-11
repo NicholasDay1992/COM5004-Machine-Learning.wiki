@@ -20,20 +20,20 @@ Warming up and recapping the basics
 ### Supervised Learning
   [07 Introduction to Machine Learning + Linear Regression](...)  
   [08 Logistic Regression](...).      
-  [09 KNN](...)  
-  [10 SVM](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
+  [09 KNN + SVM](...)  
+  [10 Decision Trees + Random Forest](https://www.youtube.com/watch?v=WoXdzBjkLSY) 
 
 ### Unsupervised Learning
-  [11 ....](...)  
-  [12 ....](...)
+  [11 PCA + K-Means](...)  
+  [12 ](...)
 
 ### Reinforcement Learning
-  [13 ...](...)  
+  [13 Q-Tables](...)  
   [14 ...](...)    
 
 ### Introduction to Deep Learning and Neural Networks
-  [15 ANNs: Perceptrons and loss]...     
-  [16 ANNs II - ML in Industry?]...
+  [15 ANNs I: Perceptrons and layers]...     
+  [16 ANNs II: Loss Optimisers]...
 
 ### NLP
   [17 Text pre-processing](...)  
