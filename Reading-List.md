@@ -11,6 +11,8 @@ In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist
 
 * [Chen, C. (2022). Reliable Machine Learning: Applying SRE Principles to ML in Production. O’Reilly. ISBN: 978-1098106225](https://learning.oreilly.com/library/view/reliable-machine-learning/9781098106218/)
 
+* [Gutman, A.J. & Goldmeier, J. (2021). Becoming a Data Head: How to Think, Speak, and Understand Data Science, Statistics, and Machine Learning. Wiley. ISBN: 978-1119741749](https://www.amazon.co.uk/Becoming-Data-Head-Understand-Statistics/dp/1119741742/ref=asc_df_1119741742/?tag=googshopuk-21&linkCode=df0&hvadid=696285193871&hvpos=&hvnetw=g&hvrand=11503710854556545080&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046071&hvtargid=pla-2281435176858&psc=1&mcid=14a908e23dce347db3fc08a82c8ce873&th=1&psc=1&hvocijid=11503710854556545080-1119741742-&hvexpln=74&gad_source=1)
+
 ### 📚 Revision on Linear Algebra and Statistical Methods that underpin ML/DS:
 
 * [James, G. Witten, D., Hastie, T. and Tibshirani, R. (2023). 2nd Ed. Introduction to Statistical Learning with Applications in Python. Springer. ISBN: 978-3031387463](https://www.statlearning.com/). **A comprehensive book by Springer on all things statistics and python applications**
