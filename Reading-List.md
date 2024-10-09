@@ -1,6 +1,8 @@
 In addition to our [COM5004 Lecture Recordings](https://www.youtube.com/playlist?list=PL9HfA4ZKbzinc3xljKYfNy_ePKBABS2e_), it is highly advised that you read/listen/watch outside of teaching sessions. Here are resources we'd recommend to support your learning of the fundamentals:
 
 ### 📚 Introduction to Data Science and Machine Learning in Python: 
+* [Deital, P & Deital, H. (2022). Intro to Python for Computer Science and Data Science. Pearson. ISBN: 978-0135404676](https://deitel.com/intro-to-python-for-computer-science-and-data-science/). 
+
 * [VanderPlas, J. (2022). 2nd Ed. Python Data Science Handbook: Essential Tools for Working with Data. O'Reilly. ISBN: 978-1098121228](https://learning.oreilly.com/library/view/python-data-science/9781098121211/). **This book contains really good sections on visualisation libraries such as numpy, pandas, matplotlib, and seaborn, and also contains machine learning sections on SKLearn**
 
 * [Géron, A. (2022). 3rd Ed. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow. O’Reilly. ISBN: 978-1098125974](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/). **This would be a good purchase if you're planning to take Deep Learning in the final year as it contains lots of content on neural networks.**
