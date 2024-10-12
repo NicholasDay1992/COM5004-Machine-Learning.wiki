@@ -8,8 +8,8 @@
 
 ### Python Warmup
 Warming up and recapping the basics   
-  [01 Python OOP](https://www.youtube.com/watch?v=RZeZ1Ig0T_E)  
-  [02 Python Types](https://www.youtube.com/watch?v=MDZX59Lrc_g)  
+  [01 Python Warmup I - OOP](https://youtu.be/Kl7fp7k4jPE?si=twyQjh9m-sXXNRuG).  
+  [02 Python Warmup II - Lists, Tuples, Sets and Dicts](https://youtu.be/S716xMF15Ec)  
 
 ### Data Visualisation with Python Libraries:
   [03 Numpy](https://www.youtube.com/watch?v=Ob_BkERxOFk)  
